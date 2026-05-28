@@ -1,0 +1,11 @@
+{
+    "folders": [
+		{
+      "name": "StringTemplate4 Solution",
+			"path": "."
+		}
+	],
+  "extensions": {
+    "unwantedRecommendations": ["ms-dotnettools.csdevkit"]
+  }
+}
